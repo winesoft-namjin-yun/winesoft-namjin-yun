@@ -7,6 +7,8 @@ I helped start the company back in 2010, and today I look after development and 
 - **[STON Edge Server](https://www.winesoft.co.kr/winesoft-ston-intro.html)** — core, caching, and proxy engine
 - **[M2 Live](https://www.m2live.io/)** — turn slow product pages into fast buying experiences
 
+I also send bug reports and fixes to the open-source projects we rely on, such as [hls.js](https://github.com/video-dev/hls.js), [Grafana lambda-promtail](https://github.com/grafana/lambda-promtail) and [Graphify](https://github.com/Graphify-Labs/graphify).
+
 ---
 
 와인소프트 IT사업부에서 기술팀을 이끌고 있습니다.<br/>
@@ -15,6 +17,8 @@ I helped start the company back in 2010, and today I look after development and 
 - **[VideoFly](https://www.videofly.co.kr/)** — 영상은 자유롭게, 운영은 가볍게
 - **[STON Edge Server](https://www.winesoft.co.kr/winesoft-ston-intro.html)** — 고성능 캐싱, 프락시 엔진
 - **[M2 Live](https://www.m2live.io/)** — 느린 상품페이지를 빠른 구매 경험으로
+
+일하며 쓰는 오픈 소스에도 버그 리포트와 수정을 보내고 있습니다. [hls.js](https://github.com/video-dev/hls.js), [Grafana lambda-promtail](https://github.com/grafana/lambda-promtail), [Graphify](https://github.com/Graphify-Labs/graphify) 등.
 
 ---
 
